@@ -1,0 +1,193 @@
+<div class="container" style="max-width:980px;margin:0 auto;padding:32px 14px;">
+  <div class="panel" style="
+    background:rgba(17,24,39,.72);
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 12px 30px rgba(0,0,0,.45);
+  ">
+
+    <!-- terminal header -->
+    <div style="
+      padding:14px 18px;
+      background:rgba(255,255,255,.04);
+      border-bottom:1px solid rgba(255,255,255,.12);
+      display:flex;
+      align-items:center;
+      gap:10px;
+      font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono',monospace;
+      color:#94a3b8;
+      font-size:13px;
+    ">
+      <span style="width:10px;height:10px;border-radius:50%;background:#ef4444;"></span>
+      <span style="width:10px;height:10px;border-radius:50%;background:#f59e0b;"></span>
+      <span style="width:10px;height:10px;border-radius:50%;background:#22c55e;"></span>
+      <span style="margin-left:8px;">idschool_ctf@arena:~$</span>
+    </div>
+
+    <!-- content -->
+    <div style="padding:26px 22px;">
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:28px;">
+
+        <!-- logo -->
+        <div style="flex:1 1 260px;min-width:240px;text-align:center;">
+          <img
+            src="/files/images/logo32.svg"
+            alt="{{ ctf_name }}"
+            style="max-width:400px;width:100%;height:auto;"
+          />
+        </div>
+
+        <!-- text -->
+        <div style="flex:1 1 320px;min-width:260px;">
+          <h1 style="margin:0 0 8px;color:#e5e7eb;font-weight:800;">
+            {{ ctf_name }}
+          </h1>
+
+          <div style="margin-bottom:14px;color:#94a3b8;font-size:15px;">
+            {{ ctf_description }}
+          </div>
+
+          <!-- terminal block -->
+          <div style="
+            padding:14px;
+            border:1px solid rgba(255,255,255,.12);
+            border-radius:14px;
+            background:rgba(11,18,32,.55);
+            font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono',monospace;
+            font-size:14px;
+          ">
+            <div style="color:#94a3b8;">$ <span style="color:#22c55e;">idschool_ctf</span> run</div>
+            <div style="margin-top:8px;color:#e5e7eb;">Capture the Flag</div>
+
+            <div style="margin-top:10px;color:#94a3b8;">
+              <span id="ctf-phase" style="color:#94a3b8;">status:</span>
+              <span id="ctf-countdown" style="color:#22c55e;font-weight:800;">LOADING…</span>
+            </div>
+
+            <!-- hidden ISO timestamps from variables (safe + simple) -->
+            <span id="ctf-start" style="display:none;">{{ ctf_start }}</span>
+            <span id="ctf-end" style="display:none;">{{ ctf_end }}</span>
+          </div>
+
+          <!-- buttons -->
+          <div style="margin-top:18px;display:flex;flex-wrap:wrap;gap:10px;">
+            <a href="/register" class="btn btn-primary btn-lg"
+               style="
+                 background:linear-gradient(90deg,#22c55e,#06b6d4);
+                 border:none;
+                 color:#071018;
+                 font-weight:800;
+                 box-shadow:0 0 14px rgba(34,197,94,.35),0 0 18px rgba(6,182,212,.25);
+               ">
+              Join / Register
+            </a>
+
+            <a href="/login" class="btn btn-default btn-lg"
+               style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#e5e7eb;">
+              Login
+            </a>
+
+            <a href="/challenges" class="btn btn-default btn-lg"
+               style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#e5e7eb;">
+              Challenges
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <hr style="border:0;border-top:1px solid rgba(255,255,255,.10);margin:26px 0;">
+
+      <!-- info boxes -->
+      <div style="display:flex;flex-wrap:wrap;gap:14px;">
+        <div style="flex:1 1 240px;padding:14px;border:1px solid rgba(255,255,255,.10);border-radius:14px;background:rgba(255,255,255,.03);">
+          <div style="color:#06b6d4;font-weight:800;margin-bottom:6px;">Rules</div>
+          <div style="color:#94a3b8;font-size:14px;line-height:1.5;">
+            Be respectful • No DoS • No sharing flags • Stay in scope.
+          </div>
+        </div>
+
+        <div style="flex:1 1 240px;padding:14px;border:1px solid rgba(255,255,255,.10);border-radius:14px;background:rgba(255,255,255,.03);">
+          <div style="color:#22c55e;font-weight:800;margin-bottom:6px;">How to play</div>
+          <div style="color:#94a3b8;font-size:14px;line-height:1.5;">
+            Open a challenge → solve → submit flag → climb the scoreboard.
+          </div>
+        </div>
+
+        <div style="flex:1 1 240px;padding:14px;border:1px solid rgba(255,255,255,.10);border-radius:14px;background:rgba(255,255,255,.03);">
+          <div style="color:#e5e7eb;font-weight:800;margin-bottom:6px;">Links</div>
+          <div style="font-size:14px;line-height:1.8;">
+            <a href="/scoreboard">Scoreboard</a><br>
+            <a href="/rules">Rules</a><br>
+            <a href="/about">About</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  function parseISO(s){
+    // CTFd provides ISO8601 timestamps; Date can parse most forms.
+    // If empty/invalid, return null.
+    if(!s) return null;
+    var d = new Date(s);
+    return isNaN(d.getTime()) ? null : d;
+  }
+
+  function formatDelta(ms){
+    if(ms < 0) ms = 0;
+    var sec = Math.floor(ms / 1000);
+    var d = Math.floor(sec / 86400); sec -= d * 86400;
+    var h = Math.floor(sec / 3600);  sec -= h * 3600;
+    var m = Math.floor(sec / 60);    sec -= m * 60;
+    return d + "d " + h + "h " + m + "m " + sec + "s";
+  }
+
+  var startStr = (document.getElementById("ctf-start") || {}).textContent || "";
+  var endStr   = (document.getElementById("ctf-end") || {}).textContent || "";
+  var start = parseISO(startStr.trim());
+  var end   = parseISO(endStr.trim());
+
+  var phaseEl = document.getElementById("ctf-phase");
+  var outEl   = document.getElementById("ctf-countdown");
+  if(!phaseEl || !outEl) return;
+
+  // If variables not configured, show READY like before
+  if(!start || !end){
+    phaseEl.textContent = "status:";
+    outEl.textContent = "READY";
+    return;
+  }
+
+  function tick(){
+    var now = new Date().getTime();
+    var s = start.getTime();
+    var e = end.getTime();
+
+    if(now < s){
+      phaseEl.textContent = "starts in:";
+      outEl.textContent = formatDelta(s - now);
+      outEl.style.color = "#06b6d4";
+      outEl.style.fontWeight = "800";
+    } else if(now >= s && now < e){
+      phaseEl.textContent = "ends in:";
+      outEl.textContent = formatDelta(e - now);
+      outEl.style.color = "#22c55e";
+      outEl.style.fontWeight = "800";
+    } else {
+      phaseEl.textContent = "status:";
+      outEl.textContent = "EVENT ENDED";
+      outEl.style.color = "#94a3b8";
+      outEl.style.fontWeight = "800";
+    }
+  }
+
+  tick();
+  setInterval(tick, 1000);
+})();
+</script>
+
