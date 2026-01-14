@@ -35,6 +35,6 @@ reverse it
 
 The keyword is the name of the challenge.
 
-### 2nd Hint (-30 points)
+### 2nd Hint (-55 points)
 
-The order of encryption: V-V-A-R
+The order of encryption: Vig-Vig-Atb-Rot

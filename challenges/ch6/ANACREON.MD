@@ -33,13 +33,8 @@ Base32 decode, then Base64 decode, then Affine decrypt with a=5, b=8 (inverse: a
 
 ### 1st Hint (-10 points)
 
-This is an Affine cipher. You need to find the inverse of the multiplication factor.
+Aff...
 
 ### 2nd Hint (-10 points)
 
-The decryption formula is D(x) = a⁻¹(x - b) mod 26. For a=5, find a⁻¹ such that 5 × a⁻¹ ≡ 1 (mod 26).
-
-### 3rd Hint (-25 points)
-
-Decode: Base32 → Base64 → Affine decrypt (a=5, b=8, inverse a=21)
-
+...ine Cipher
