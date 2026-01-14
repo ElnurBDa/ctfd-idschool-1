@@ -1,0 +1,10 @@
+Psychohistory has two main meanings:
+
+a real-world interdisciplinary field using psychology to understand historical behavior, and a fictional mathematical science from Isaac Asimov's Foundation series that predicts the future of large populations. In reality, it combines psychoanalysis with history to explore unconscious motivations in individuals and societies, while in fiction, it uses complex math to model societal trends, treating people like particles in physics to forecast galactic events. 
+
+There are no departments dedicated to "psychohistory" in any institution of higher learning, although some history departments have run courses in it. Psychohistory remains a controversial field of study, facing criticism in the academic community, with critics referring to it as a pseudoscience.
+
+ The term psychohistory (originally written psycho-history) emerged in America in the 1950s to designate historical writings utilizing psychology, for the most part depth psychology, as their primary frame of reference or mode of explanation.
+
+IDSCTF{s3ld0n-1s-pr0ud}
+
