@@ -146,5 +146,11 @@ pre, code{
   border: 1px solid var(--border) !important;
   color: var(--text-0) !important;
 }
+
+.challenge-solved {
+    background-color: #4CD2FF !important;
+    opacity: 1.0;
+    border: none;
+}
 </style>
 

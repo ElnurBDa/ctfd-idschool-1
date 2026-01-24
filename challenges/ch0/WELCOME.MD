@@ -25,6 +25,6 @@ Put this into source code of index page.
 
 ## Hint
 
-### 1st Hint (-10 points)
+### 1st Hint (0 points)
 
 Right click → View Page Source
