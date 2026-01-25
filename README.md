@@ -63,18 +63,18 @@ ctfd-idschool/
 - **ch7 - Terminus** (200 pts) - [Challenge Description](challenges/ch7/TERMINUS.MD)
 - **ch8 - Comporellon** (150 pts) - [Challenge Description](challenges/ch8/COMPORELLON.MD)
 
-### Forensics
-- **ch14 - Linus** (100 pts) - [Challenge Description](challenges/ch14/LINUS.MD)
-- **ch15 - Richard** (100 pts) - [Challenge Description](challenges/ch15/RICHARD.MD)
-- **ch16 - Berners-Lee** (150 pts) - [Challenge Description](challenges/ch16/BERNERSLEE.MD)
-- **ch17 - The Humble Author** (100 pts) - [Challenge Description](challenges/ch17/THE-HUMBLE-AUTHOR.MD)
-
 ### Steganography
 - **ch9 - Mint** (125 pts) - [Challenge Description](challenges/ch9/MINT.MD)
 - **ch10 - Cinnamon** (75 pts) - [Challenge Description](challenges/ch10/CINNAMON.MD)
 - **ch11 - Pepper** (75 pts) - [Challenge Description](challenges/ch11/PEPPER.MD)
 - **ch12 - Sugar** (125 pts) - [Challenge Description](challenges/ch12/SUGAR.MD)
 - **ch13 - Salt** (150 pts) - [Challenge Description](challenges/ch13/SALT.MD)
+
+### Forensics
+- **ch14 - Linus** (100 pts) - [Challenge Description](challenges/ch14/LINUS.MD)
+- **ch15 - Richard** (100 pts) - [Challenge Description](challenges/ch15/RICHARD.MD)
+- **ch16 - Berners-Lee** (150 pts) - [Challenge Description](challenges/ch16/BERNERSLEE.MD)
+- **ch17 - The Humble Author** (100 pts) - [Challenge Description](challenges/ch17/THE-HUMBLE-AUTHOR.MD)
 
 ### OSINT
 - **ch18 - Krokodil** (100 pts) - [Challenge Description](challenges/ch18/KROKODIL.MD)
