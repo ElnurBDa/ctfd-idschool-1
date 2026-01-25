@@ -8,7 +8,7 @@ crypto
 
 ## Description
 
-The solar system's brightest planet hides a secret. E**x**clusively **or** not but the secret should be found out: `RElGUjZBUUdCNDVDQTdaQU9VUUhRNUw2UElTSEFQRDJHSjdDMlBUUUdVUVRLTFE9`. And it is said that there is a **based** sum: `181`.
+The solar system's brightest planet hides a secret. E**x**clusively **or** not but the secret should be found out: `jQu+%s6TX3s6fKJr9qIkr9qr%pm_0-rr:^Dq<\%>r9hkpq8U;Iq#&+XpmV)Ks2N@NkF:2sqn\knr5QR:`. And it is said that there is a **based** sum: `181`.
 
 ## To Prepare
 
