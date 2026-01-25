@@ -1,13 +1,13 @@
 <div align="center">
-  <img src="logo/logo.svg" alt="IDSchool CTF Logo" width="400">
+  <img src="logo/logo.svg" alt="IDSchool CTF Logo" width="600">
 </div>
 
 # IDSchool CTF #1
 
 > A Capture The Flag competition focused on cybersecurity fundamentals, practical hacking skills, and defensive thinking.
 
-**Event Duration:** 24-25.01.2026
-**Organized by:** Elnur Badalov
+- **Event Duration:** 24-25.01.2026
+- **Organized by:** Elnur Badalov
 
 ---
 
