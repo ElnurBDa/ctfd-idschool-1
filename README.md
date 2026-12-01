@@ -149,7 +149,7 @@ This CTF covers:
 
 ## 📄 License
 
-This CTF challenge repository is provided for educational purposes. Feel free to use and modify for your own CTF events.
+Released under the [MIT License](LICENSE) — free to use and modify, including for your own CTF events; please keep the copyright and license notice.
 
 ---
 
